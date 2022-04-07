@@ -50,6 +50,6 @@
 
 ## 프로젝트 구조
 
-![서비스 아키텍처](https://user-images.githubusercontent.com/89131236/161880593-3cd701fc-6cf3-4115-a34f-54bf011f3865.png)
+![서비스 아키텍처 (1)](https://user-images.githubusercontent.com/89131236/162145443-5e05f603-8619-45c8-a311-27ba577e043f.png)
 
 
